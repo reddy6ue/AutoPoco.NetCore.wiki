@@ -44,28 +44,18 @@ Create a list of users, call the first 5 of them Bob, call the next 5 of them Al
                 .Get();
 ```
 
-# 
-First Name 
-0 
-Bob 
-1 
-Bob 
-2 
-Bob 
-3 
-Bob 
-4 
-Bob 
-5 
-Alice 
-6 
-Alice 
-7 
-Alice 
-8 
-Alice 
-9 
-Alice 
+\# | First Name 
+---|-----------
+0 | Bob 
+1 | Bob 
+2 | Bob 
+3 | Bob 
+4 | Bob 
+5 | Alice 
+6 | Alice 
+7 | Alice 
+8 | Alice 
+9 | Alice 
 
 
 ### Example
@@ -81,29 +71,17 @@ Create a list of users, call a 5 randoms Bob, and the other 5 randoms Alice
                 .Get();
 ```
 
-# 
-First Name 
-0 
-Bob 
-1 
-Alice
-2 
-Alice
-3 
-Bob 
-4 
-Bob 
-5 
-Alice 
-6 
-Bob
-7 
-Alice 
-8 
-Bob
-9 
-Alice 
-
+\# | First Name 
+0 | Bob 
+1 | Alice
+2 | Alice
+3 | Bob 
+4 | Bob 
+5 | Alice 
+6 | Bob
+7 | Alice 
+8 | Bob
+9 | Alice 
 
 ### Example
 Create a list of users, call a 5 randoms Bob, and the other 5 randoms Alice
@@ -125,36 +103,14 @@ Ensure the last 5 have last names of "Red"
                 .Get();
 ```
 
-# 
-First Name 
-Last Name 
-0 
-Bob 
-Blue 
-1 
-Alice
-Blue 
-2 
-Alice
-Blue 
-3 
-Bob 
-Blue 
-4 
-Bob 
-Blue 
-5 
-Alice 
-Red 
-6 
-Bob
-Red 
-7 
-Alice 
-Red 
-8 
-Bob
-Red 
-9 
-Alice 
-Red 
+# | First Name | Last Name 
+0 | Bob | Blue 
+1 | Alice | Blue 
+2 | Alice | Blue 
+3 | Bob | Blue 
+4 | Bob | Blue 
+5 | Alice | Red 
+6 | Bob | Red 
+7 | Alice | Red 
+8 | Bob | Red 
+9 | Alice | Red 
