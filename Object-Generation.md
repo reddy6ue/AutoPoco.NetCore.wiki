@@ -103,7 +103,8 @@ Ensure the last 5 have last names of "Red"
                 .Get();
 ```
 
-# | First Name | Last Name 
+\# | First Name | Last Name 
+---|------------|----------
 0 | Bob | Blue 
 1 | Alice | Blue 
 2 | Alice | Blue 
