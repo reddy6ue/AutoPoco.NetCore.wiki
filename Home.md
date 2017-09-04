@@ -21,7 +21,7 @@ SimpleUser user = session.Single<SimpleUser>().Get();
 List<SimpleUser> users = session.List<SimpleUser>(100).Get();
 ```
 ## Further Reading
-* Read more about configuration [here](../Configuration) 
-* Read more about conventions [here](../Conventions) 
-* Read more about factories/sessions [here](../Factories-and-Sessions) 
-* Read more about Object Generation [here](../Object-Generation)
+* Read more about configuration [here](Configuration) 
+* Read more about conventions [here](Conventions) 
+* Read more about factories/sessions [here](Factories-and-Sessions) 
+* Read more about Object Generation [here](Object-Generation)
