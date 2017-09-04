@@ -38,7 +38,7 @@ mFactory = AutoPocoContainer.Configure(x =>
 * SomeType uses a RandomStringSource, which will generate a random string between 5-10 characters in length 
   * (therefore demonstrating that parameters can be passed into data sources)
 
-A complete list of AutoPoco provided data sources can be found [here]
+A complete list of AutoPoco provided data sources can be found [here](./Datasource-List)
 * **Note:** Shortcuts to certain data sources are exposed as extension methods on certain types 
   * On strings, Random(int min, int max) will set the property to a random length between min and max 
   * On all types, Value(Object obj) will set the property to some hard coded value
