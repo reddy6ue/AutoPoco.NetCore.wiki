@@ -14,7 +14,9 @@ IGenerationSessionFactory factory = AutoPocoContainer.Configure(x =>
 ## 2) Get a session from that factory
 ``` CSharp
 IGenerationSession session = factory.CreateSession();
-3) Create objects
+```
+## 3) Create objects
+``` CSharp
 SimpleUser user = session.Single<SimpleUser>().Get();
 List<SimpleUser> users = session.List<SimpleUser>(100).Get();
 ```
